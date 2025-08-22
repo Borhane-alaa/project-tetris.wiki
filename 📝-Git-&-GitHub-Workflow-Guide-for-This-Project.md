@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>📝 Git &amp; GitHub Workflow Guide for This Project</h1>
+<!--StartFragment--><html><head></head><body>
 <p>This guide explains <strong>how to manage version control</strong> for this project using Git and GitHub. Follow it step by step to keep your code organized, safe, and up to date.</p>
 <hr>
 <h2>1️⃣ Initial Setup (One-Time)</h2>
